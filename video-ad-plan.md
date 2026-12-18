@@ -1,4 +1,6 @@
-# Hopalong video ad: the plan
+# Hopalong video ad: the plan (REPLACED)
+
+Replaced Dec 18 2026 by the first test in the content loop: "POV: your friends have Hopalong" (14s, real footage, 0 credits). See davenport-brain docs/content-loop.md. Ben said no to the 36-credit clip below.
 
 ## The format: "group chat fail → app fixes it"
 A fake group chat fills the screen, then the app solves it, then real friends are out together.
